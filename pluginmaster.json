@@ -3,7 +3,7 @@
     "Author": "BigLoopy",
     "Name": "Sahlad Bar",
     "InternalName": "SahladBar",
-    "AssemblyVersion": "0.6.0.0",
+    "AssemblyVersion": "0.7.0.0",
     "Description": "Records your bags, retainers, saddlebags, glamour storage and homes as you visit them, across all your characters. Search everything in one place, spot spare items worth selling (with Universalis prices and troll-listing checks), and see which mounts, minions, orchestrion rolls, emotes, logs and quests you still need.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -20,10 +20,10 @@
     "Punchline": "Where is everything, what could you sell, and what is left to collect?",
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/BigLoopy/dalamud-plugins",
-    "LastUpdate": 1796183524,
-    "DownloadLinkInstall": "https://github.com/BigLoopy/dalamud-plugins/releases/download/sahladbar-v0.6.0.0/SahladBar.zip",
-    "DownloadLinkUpdate": "https://github.com/BigLoopy/dalamud-plugins/releases/download/sahladbar-v0.6.0.0/SahladBar.zip",
-    "DownloadLinkTesting": "https://github.com/BigLoopy/dalamud-plugins/releases/download/sahladbar-v0.6.0.0/SahladBar.zip",
+    "LastUpdate": 1796313346,
+    "DownloadLinkInstall": "https://github.com/BigLoopy/dalamud-plugins/releases/download/sahladbar-v0.7.0.0/SahladBar.zip",
+    "DownloadLinkUpdate": "https://github.com/BigLoopy/dalamud-plugins/releases/download/sahladbar-v0.7.0.0/SahladBar.zip",
+    "DownloadLinkTesting": "https://github.com/BigLoopy/dalamud-plugins/releases/download/sahladbar-v0.7.0.0/SahladBar.zip",
     "IsTestingExclusive": false
   }
 ]
