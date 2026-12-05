@@ -1,0 +1,24 @@
+[
+  {
+    "Author": "BigLoopy",
+    "Name": "Sahlad Bar",
+    "InternalName": "SahladBar",
+    "AssemblyVersion": "0.8.3.0",
+    "Description": "Sorry, we're closed.",
+    "ApplicableVersion": "any",
+    "Tags": [],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Sorry, we're closed.",
+    "AcceptsFeedback": true,
+    "RepoUrl": "https://github.com/BigLoopy/dalamud-plugins",
+    "LastUpdate": 1796507557,
+    "DownloadLinkInstall": "https://github.com/BigLoopy/dalamud-plugins/releases/download/sahladbar-v0.8.3.0/SahladBar.zip",
+    "DownloadLinkUpdate": "https://github.com/BigLoopy/dalamud-plugins/releases/download/sahladbar-v0.8.3.0/SahladBar.zip",
+    "DownloadLinkTesting": "https://github.com/BigLoopy/dalamud-plugins/releases/download/sahladbar-v0.8.3.0/SahladBar.zip",
+    "IsTestingExclusive": false
+  }
+]
